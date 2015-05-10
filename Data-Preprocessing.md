@@ -26,8 +26,8 @@ The static function **probRela/User.writeOutSortedResult()** outputs the preproc
 
 ## Output
 
-The sorted check-ins in the following folder:
+The sorted check-ins are stored in the following folder:
 
 ../../dataset/gowalla/sorteddata/
 
-In the folder, there are 107,092 files. Each file corresponds to one user. File name is the user id, and file content is the check-ins information.
+In the folder, there are 107,092 files. Each file corresponds to one user. File name is the user id, and file content is the check-ins information. The file size ranges from 1kb to 100kb. In total, the folder has a size of 311MB, and takes 601 MB of disk space.
