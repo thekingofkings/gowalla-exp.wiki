@@ -1,6 +1,13 @@
 # Overview of various Java Classes
 
-In this page, I gave an rough idea of the implementation structure.
+In this page, I gave a general description of the implementation structure.
+
+
+## *probRela/Record.java*
+
+This class instantiates one **check-in** objects. Each *Record* object has the following fields: userID
+
+
 
 ## *probRela/User.java* 
 
@@ -16,3 +23,4 @@ Instantiate an *User* object with their *userID* field, and check-ins stored in 
 
 1. *addAllUser()* initialize all users in the static field *allUserSet*.
 2. *findFrequentUserTopK()* initialize the top K users with the most check-ins. These users are stored in the class field *frquentUserSet*.
+
