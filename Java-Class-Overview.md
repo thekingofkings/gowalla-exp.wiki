@@ -5,7 +5,13 @@ In this page, I gave a general description of the implementation structure.
 
 ## *probRela/Record.java*
 
-This class instantiates one **check-in** objects. Each *Record* object has the following fields: userID
+This class instantiates one **check-in** objects. Each *Record* object has the following fields: userID, time (strng), timestamp (long), latitude, longitude, location ID.
+
+**Instance Method"":
+
+1. Constructor use one line of the raw file.
+2. Various getter/setter
+3. *distanceTo()* gives the distance between any two records.
 
 
 
