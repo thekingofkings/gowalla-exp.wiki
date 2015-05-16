@@ -13,5 +13,6 @@ Instantiate an *User* object with their *userID* field, and check-ins stored in 
 3. *locationWeight(Record rt)* return the user's visiting probability at the given location.
 
 **Class Method**:
+
 1. *addAllUser()* initialize all users in the static field *allUserSet*.
 2. *findFrequentUserTopK()* initialize the top K users with the most check-ins. These users are stored in the class field *frquentUserSet*.
